@@ -2,6 +2,8 @@
 
 If using the azureKey-vault than you you need to login to azure.
 ---
+az login 
+
 
 ## Run the tool  
 
